@@ -1,0 +1,88 @@
+= EN 99001:2026
+:docnumber: 99001
+:revdate: 2026-03
+:copyright-year: 2026
+:docidentifier-additional: EN:EN {docnumber}:{copyright-year}
+:language: en
+:en-agency: CEN
+:title-intro-en: Fictional sample standards
+:title-main-en: Part 1: Demonstration document for the metanorma-en flavour
+:title-intro-fr: Normes factices d'exemple
+:title-main-fr: Partie 1 : Document de démonstration pour la déclinaison metanorma-en
+:title-intro-de: Fiktive Beispielnormen
+:title-main-de: Teil 1: Demonstrationsdokument für die metanorma-en-Ausprägung
+:doctype: european-standard
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional samples
+:secretariat: Fictional Secretariat
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CEN publication and contains no CEN copyrighted
+material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== European foreword
+
+This document (EN 99001:2026) has been prepared by Technical Committee CEN/TC 999
+"Fictional samples", the secretariat of which is held by Fictional Secretariat.
+
+FICTIONAL SAMPLE: EN 99001:2026 is an invented document written to demonstrate
+the metanorma-en flavour. It is not a CEN publication and does not correspond to
+any real standard.
+
+This European Standard shall be given the status of a national standard, either by
+publication of an identical text or by endorsement, at the latest by September
+2026 and conflicting national standards shall be withdrawn at the latest by
+September 2026.
+
+According to the CEN/CENELEC Internal Regulations, the national standards
+organizations of the following countries are bound to implement this European
+Standard: Austria, Belgium, Cyprus, Czech Republic, Denmark, Estonia, Finland,
+France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania,
+Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia,
+Spain, Sweden, Switzerland and United Kingdom.
+
+== Scope
+
+This fictional sample specifies general requirements for a demonstration
+document. It is intended only to illustrate the output of the metanorma-en
+flavour and does not describe any real product, service or test.
+
+NOTE: This document is entirely fictional. All designations, names and
+provisions are invented for the demonstration.
+
+== Terms and definitions
+
+For the purposes of this document, the following terms and definitions apply.
+
+=== demonstration document
+
+document created to show the layout of a standard
+
+== Principle
+
+A demonstration document is prepared, compiled and inspected. No measurement is
+made and no product is evaluated.
+
+== Procedure
+
+=== Preparation
+
+Prepare the source document and set the header attributes of the sample.
+
+=== Compilation
+
+Compile the document with the flavour and compare the result with the published
+sample.
+
+== Test report
+
+The report shall record the designation of the sample and the compilation date.

@@ -1,0 +1,5 @@
+_site/
+*.err.html
+*.err
+*.asciidoc.log.txt
+tmp/

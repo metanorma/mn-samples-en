@@ -1,0 +1,53 @@
+= EN 99008:2026
+:docnumber: 99008
+:revdate: 2026-09
+:copyright-year: 2026
+:docidentifier-additional: EN:EN {docnumber}:{copyright-year}
+:language: de
+:en-agency: CEN
+:title-intro-en: Fictional sample standards
+:title-main-en: Part 8: German-language demonstration edition
+:title-intro-fr: Normes factices d'exemple
+:title-main-fr: Partie 8 : Édition de démonstration en langue allemande
+:title-intro-de: Fiktive Beispielnormen
+:title-main-de: Teil 8: Deutschsprachige Demonstrationsausgabe
+:doctype: european-standard
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional samples
+:secretariat: Fictional Secretariat
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour (German-language edition). The designation, titles,
+committee and all clause text are invented; this is not a CEN publication and
+contains no CEN copyrighted material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== Europäisches Vorwort
+
+Dieses Dokument (EN 99008:2026) wurde vom Technischen Komitee CEN/TC 999
+"Fictional samples" erarbeitet, dessen Sekretariat von Fictional Secretariat
+gehalten wird.
+
+FIKTIVES BEISPIEL: EN 99008:2026 ist ein erfundenes Dokument, das die
+metanorma-en-Ausprägung demonstriert. Es ist keine CEN-Veröffentlichung und
+entspricht keiner realen Norm.
+
+== Anwendungsbereich
+
+Dieses fiktive Beispiel legt allgemeine Anforderungen an ein
+Demonstrationsdokument fest. Es dient ausschließlich der Darstellung der
+Ausgabe der metanorma-en-Ausprägung.
+
+ANMERKUNG: Dieses Dokument ist vollständig fiktiv. Alle Bezeichnungen, Namen
+und Festlegungen sind für die Demonstration erfunden.
+
+== Verfahren
+
+Das fiktive Dokument wird vorbereitet, kompiliert und geprüft.

@@ -1,0 +1,35 @@
+= CEN-CENELEC Guide 990:2026
+:docnumber: 990
+:revdate: 2026-02
+:copyright-year: 2026
+:language: en
+:title-intro-en: Fictional guidance documents
+:title-main-en: The fictional guide to demonstration
+:title-intro-fr: Documents d'orientation factices
+:title-main-fr: Le guide fictif de la démonstration
+:title-intro-de: Fiktive Leitfäden
+:title-main-de: Der fiktive Leitfaden zur Demonstration
+:doctype: guide
+:docstage: 60
+:docsubstage: 60
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles and all clause text are
+invented; this is not a CEN or CENELEC publication and contains no CEN or
+CENELEC copyrighted material.
+////
+
+== The fictional guide to demonstration
+
+FICTIONAL SAMPLE: CEN-CENELEC Guide 990:2026 is an invented document written to
+demonstrate the metanorma-en flavour. It is not a CEN or CENELEC publication
+and does not correspond to any real guide or standard.
+
+This fictional guide describes how a demonstration document is prepared. It
+is intended only to illustrate the guide output of the metanorma-en flavour.
+
+The guide shall record its designation and its compilation date.

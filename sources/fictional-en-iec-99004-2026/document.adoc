@@ -1,0 +1,57 @@
+= EN IEC 99004:2026
+:docnumber: 99004
+:revdate: 2026-05
+:copyright-year: 2026
+:docidentifier-additional: EN:EN IEC 99004:2026
+:language: en
+:en-agency: CENELEC
+:title-main-en: Fictional measurement methods - Part 1: General demonstration (IEC 99004-1:2026)
+:title-main-fr: Méthodes de mesure factices - Partie 1: Démonstration générale (IEC 99004-1:2026)
+:title-main-de: Fiktive Messverfahren - Teil 1: Allgemeine Demonstration (IEC 99004-1:2026)
+:doctype: european-standard
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional measurement methods
+:library-ics: 17.020
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CENELEC publication and contains no CENELEC or IEC
+copyrighted material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== European foreword
+
+This document (EN IEC 99004:2026) consists of the text of IEC 99004-1:2026
+prepared by IEC/TC 999 "Fictional measurement methods".
+
+FICTIONAL SAMPLE: EN IEC 99004:2026 is an invented document written to
+demonstrate the metanorma-en flavour. It is not a CENELEC or IEC publication
+and does not correspond to any real standard.
+
+The text of the International Standard IEC 99004-1:2026 was approved by
+CENELEC as a European Standard without any modification.
+
+== Scope
+
+This fictional sample specifies general demonstration methods for fictional
+measurement. It is intended only to illustrate the CENELEC adoption output of
+the metanorma-en flavour.
+
+NOTE: This document is entirely fictional. All designations, names and
+provisions are invented for the demonstration.
+
+== Measurement methods
+
+=== General
+
+The fictional measurement shall be performed on an imaginary specimen.
+
+=== Report
+
+The report shall record the designation of the sample and the compilation date.

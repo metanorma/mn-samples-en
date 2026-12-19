@@ -1,0 +1,17 @@
+---
+metanorma:
+  source:
+    files:
+      - sources/fictional-en-99001-2026/document.adoc
+      - sources/fictional-pren-99002-2026/document.adoc
+      - sources/fictional-fpr-en-99003-2026/document.adoc
+      - sources/fictional-en-iec-99004-2026/document.adoc
+      - sources/fictional-cen-ts-99005-2026/document.adoc
+      - sources/fictional-clc-tr-99006-2026/document.adoc
+      - sources/fictional-cwa-99007-2026/document.adoc
+      - sources/fictional-cen-cenelec-guide-990-2026/document.adoc
+      - sources/fictional-de-en-99008-2026/document.adoc
+
+  collection:
+    name: Metanorma EN fictional samples (CEN/CENELEC)
+    organization: Fictional sample documents

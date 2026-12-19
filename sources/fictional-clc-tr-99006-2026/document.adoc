@@ -1,0 +1,45 @@
+= CLC/TR 99006:2026
+:docnumber: 99006
+:revdate: 2026-06
+:copyright-year: 2026
+:language: en
+:en-agency: CENELEC
+:title-intro-en: Fictional technical reports
+:title-main-en: Survey of imaginary practice in fictional laboratories
+:title-intro-fr: Rapports techniques factices
+:title-main-fr: Enquête sur une pratique imaginaire dans des laboratoires fictifs
+:title-intro-de: Fiktive technische Berichte
+:title-main-de: Übersicht über die eingebildete Praxis in fiktiven Laboratorien
+:doctype: technical-report
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional electrical apparatus
+:library-ics: 29.020
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CENELEC publication and contains no CENELEC
+copyrighted material.
+////
+
+This Technical Report was approved by CENELEC on 2026-01-15.
+
+FICTIONAL SAMPLE: CLC/TR 99006:2026 is an invented document written to
+demonstrate the metanorma-en flavour. It is not a CENELEC publication and does
+not correspond to any real standard.
+
+== Scope
+
+This fictional technical report surveys imaginary practice in fictional
+laboratories. It is intended only to illustrate the technical report output of
+the metanorma-en flavour.
+
+== Findings
+
+The fictional laboratories report imaginary measurements.
+
+The report shall record its designation and its compilation date.

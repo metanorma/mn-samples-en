@@ -1,0 +1,55 @@
+= CEN/TS 99005:2026
+:docnumber: 99005
+:revdate: 2026-04
+:copyright-year: 2026
+:language: en
+:en-agency: CEN
+:title-intro-en: Fictional technical specifications
+:title-main-en: Demonstration guidance for an imaginary technique
+:title-intro-fr: Spécifications techniques factices
+:title-main-fr: Lignes directrices de démonstration pour une technique imaginaire
+:title-intro-de: Fiktive technische Spezifikationen
+:title-main-de: Demonstrationsleitfaden für ein eingebildetes Verfahren
+:doctype: technical-specification
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional samples
+:secretariat: Fictional Secretariat
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CEN publication and contains no CEN copyrighted
+material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== Foreword
+
+This document (CEN/TS 99005:2026) has been prepared by Technical Committee
+CEN/TC 999 "Fictional samples", the secretariat of which is held by Fictional
+Secretariat.
+
+FICTIONAL SAMPLE: CEN/TS 99005:2026 is an invented document written to
+demonstrate the metanorma-en flavour. It is not a CEN publication and does not
+correspond to any real standard.
+
+== Scope
+
+This fictional technical specification gives demonstration guidance for an
+imaginary technique. It is intended only to illustrate the technical
+specification output of the metanorma-en flavour.
+
+NOTE: This document is entirely fictional. All designations, names and
+provisions are invented for the demonstration.
+
+== Guidance
+
+The imaginary technique shall be described in the specification and shall not
+be applied.
+
+The specification shall record its designation and its compilation date.

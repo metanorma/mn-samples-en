@@ -1,0 +1,54 @@
+= CWA 99007:2026
+:docnumber: 99007
+:revdate: 2026-07
+:copyright-year: 2026
+:language: en
+:en-agency: CEN
+:title-intro-en: Fictional workshop agreements
+:title-main-en: Demonstration agreement of the fictional workshop
+:title-intro-fr: Accords d'atelier factices
+:title-main-fr: Accord de démonstration de l'atelier fictif
+:title-intro-de: Fiktive Workshop-Vereinbarungen
+:title-main-de: Demonstrationsvereinbarung des fiktiven Workshops
+:doctype: european-workshop-agreement
+:docstage: 60
+:docsubstage: 60
+:technical-committee-number: 999
+:technical-committee: Fictional samples
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CEN publication and contains no CEN copyrighted
+material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== Foreword
+
+CWA 99007 is a technical agreement, developed and approved by an open,
+independent Workshop structure within the framework of the CEN-CENELEC system.
+
+CWA 99007 reflects the agreement only of the registered participants
+responsible for its content, and was developed in accordance with the
+CEN-CENELEC rules and practices for the development and approval of
+CEN/CENELEC Workshop Agreements.
+
+FICTIONAL SAMPLE: CWA 99007:2026 is an invented document written to demonstrate
+the metanorma-en flavour. It is not a CEN publication and does not correspond to
+any real standard.
+
+== Scope
+
+This fictional workshop agreement describes the demonstration agreement of
+the fictional workshop. It is intended only to illustrate the CWA output of
+the metanorma-en flavour.
+
+== Agreement
+
+The participants agree that the fictional workshop exists.
+
+The agreement shall record its designation and its compilation date.

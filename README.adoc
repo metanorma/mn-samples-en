@@ -1,0 +1,67 @@
+= metanorma-en public samples
+
+== Warning: fictional documents
+
+Every document in this repository is *fictional*. The designations
+(`EN 99001:2026`, `prEN 99002:2026`, `CEN/TS 99005:2026`, ...), the titles,
+the technical committees and the clause text are invented to demonstrate the
+`metanorma-en` flavour (https://github.com/metanorma/metanorma-en) and its
+output formats.
+
+They are *not* CEN or CENELEC publications, they do not correspond to any
+real standard, and they contain no CEN/CENELEC copyrighted material. Every
+document says so in its European foreword.
+
+== Samples
+
+[cols="3,2,3"]
+|===
+h| Source h| Designation h| Deliverable family
+
+| `sources/fictional-en-99001-2026/document.adoc`
+| EN 99001:2026
+| european-standard (CEN, trilingual titles)
+
+| `sources/fictional-pren-99002-2026/document.adoc`
+| prEN 99002:2026
+| european-standard (CEN, stage 40 draft)
+
+| `sources/fictional-fpr-en-99003-2026/document.adoc`
+| FprEN 99003:2026
+| european-standard (CENELEC, stage 50 draft)
+
+| `sources/fictional-en-iec-99004-2026/document.adoc`
+| EN IEC 99004:2026
+| european-standard (CENELEC, IEC adoption)
+
+| `sources/fictional-cen-ts-99005-2026/document.adoc`
+| CEN/TS 99005:2026
+| technical-specification
+
+| `sources/fictional-clc-tr-99006-2026/document.adoc`
+| CLC/TR 99006:2026
+| technical-report (CENELEC)
+
+| `sources/fictional-cwa-99007-2026/document.adoc`
+| CWA 99007:2026
+| european-workshop-agreement
+
+| `sources/fictional-cen-cenelec-guide-990-2026/document.adoc`
+| CEN-CENELEC Guide 990:2026
+| guide (CEN-CENELEC)
+
+| `sources/fictional-de-en-99008-2026/document.adoc`
+| EN 99008:2026
+| european-standard (German-language edition)
+|===
+
+== Commands
+
+[source,console]
+----
+bundle install
+bundle exec metanorma site generate   # or: make build
+----
+
+The `Gemfile` tracks `metanorma-en` from the repository `main` until a gem
+release carries the EN delivery layer.

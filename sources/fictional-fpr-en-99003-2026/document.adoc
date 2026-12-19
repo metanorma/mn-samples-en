@@ -1,0 +1,52 @@
+= FprEN 99003:2026
+:docnumber: 99003
+:revdate: 2026-08
+:copyright-year: 2026
+:docidentifier-additional: EN:FprEN 99003:2026
+:language: en
+:en-agency: CENELEC
+:title-main-en: Fictional electronic apparatus - Safety demonstration requirements (formal vote draft)
+:title-main-fr: Appareils électroniques factices - Exigences de démonstration de sécurité (projet soumis au vote formel)
+:title-main-de: Fiktive elektronische Geräte - Demonstrationsanforderungen an die Sicherheit (Entwurf zur förmlichen Abstimmung)
+:doctype: european-standard
+:docstage: 50
+:technical-committee-number: 999
+:technical-committee: Fictional electrical apparatus
+:library-ics: 29.020
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CENELEC publication and contains no CENELEC
+copyrighted material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== European foreword
+
+This document (FprEN 99003:2026) has been prepared by Technical Committee
+CLC/TC 999, "Fictional electrical apparatus".
+
+FICTIONAL SAMPLE: FprEN 99003:2026 is an invented draft written to demonstrate
+the metanorma-en flavour. It is not a CENELEC publication and does not
+correspond to any real standard.
+
+This document is currently submitted to the Formal Vote.
+
+== Scope
+
+This fictional draft specifies demonstration requirements for fictional
+electronic apparatus. It is intended only to illustrate the stage 50 draft
+output of the metanorma-en flavour.
+
+NOTE: This document is entirely fictional. All designations, names and
+provisions are invented for the demonstration.
+
+== Demonstration requirements
+
+The fictional apparatus shall be described in the draft and shall not be
+constructed.
+
+The draft shall record its designation and its stage.

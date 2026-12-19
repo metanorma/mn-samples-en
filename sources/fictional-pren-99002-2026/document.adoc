@@ -1,0 +1,65 @@
+= prEN 99002:2026
+:docnumber: 99002
+:revdate: 2026-10
+:copyright-year: 2026
+:docidentifier-additional: EN:prEN 99002:2026
+:language: en
+:en-agency: CEN
+:title-intro-en: Fictional sample standards
+:title-main-en: Part 2: Fictional requirements for an imaginary service (draft)
+:title-intro-fr: Normes factices d'exemple
+:title-main-fr: Partie 2 : Exigences factices pour un service imaginaire (projet)
+:title-intro-de: Fiktive Beispielnormen
+:title-main-de: Teil 2: Fiktive Anforderungen an einen eingebildeten Dienst (Entwurf)
+:doctype: european-standard
+:docstage: 40
+:technical-committee-number: 999
+:technical-committee: Fictional samples
+:secretariat: Fictional Secretariat
+:library-ics: 01.120
+:mn-document-class: en
+:no-isobib:
+
+////
+FICTIONAL SAMPLE DOCUMENT. Written from scratch to demonstrate the
+metanorma-en flavour. The designation, titles, committee and all clause text
+are invented; this is not a CEN publication and contains no CEN copyrighted
+material.
+////
+
+[.preface,type=european-foreword,heading=foreword,keeptitle=true]
+== European foreword
+
+This document (prEN 99002:2026) has been prepared by Technical Committee
+CEN/TC 999 "Fictional samples", the secretariat of which is held by Fictional
+Secretariat.
+
+FICTIONAL SAMPLE: prEN 99002:2026 is an invented draft written to demonstrate
+the metanorma-en flavour. It is not a CEN publication and does not correspond to
+any real standard.
+
+This document is currently submitted to the CEN Enquiry.
+
+== Scope
+
+This fictional draft gives requirements for an imaginary service that does not
+exist. It is intended only to illustrate the draft output of the metanorma-en
+flavour.
+
+NOTE: This document is entirely fictional. All designations, names and
+provisions are invented for the demonstration.
+
+== Terms and definitions
+
+For the purposes of this document, the following terms and definitions apply.
+
+=== imaginary service
+
+service that is described for demonstration purposes only and that is not
+rendered in any form
+
+== Requirements
+
+The imaginary service shall be described in the draft and shall not be delivered.
+
+The draft shall record its designation and its stage.
