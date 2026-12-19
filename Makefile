@@ -3,4 +3,4 @@
 .PHONY: build
 
 build:
-	bundle exec metanorma site generate
+	bundle exec metanorma site generate --agree-to-terms
