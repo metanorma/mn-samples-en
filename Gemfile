@@ -1,12 +1,8 @@
 source "https://rubygems.org"
 
 gem "metanorma-cli"
-# metanorma-en on RubyGems predates the EN delivery layer (languages,
-# cover, deliverable families, embed); track the repository main until the
-# next gem release carries it.
-gem "metanorma-en", git: "https://github.com/metanorma/metanorma-en", branch: "main"
-# metanorma 3.0.11 constrains leptris to ~> 1.9; moxml 0.6.56 raises its
-# minimum leptris binding to 1.10.1.0, so a fresh resolve pairs it with an
-# older leptris and the moxml adapter refuses to load. Pin the last
-# compatible moxml release until metanorma widens the leptris constraint.
-gem "moxml", "0.6.55"
+gem "metanorma-en"
+# html2doc 1.12.7 moved to Moxml; metanorma-iso 3.5.73 Word conversion
+# calls add_next_sibling(NodeSet), which Moxml rejects (metanorma-iso#2109).
+# Pin 1.12.6 until the metanorma-iso fix is released.
+gem "html2doc", "1.12.6"
